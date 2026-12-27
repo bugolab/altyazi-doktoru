@@ -27,7 +27,7 @@ Hiçbir kelimeyi değiştirmez. Kendisinin çözemediğini "elle bak" diye liste
 
 ## Tarayıcıda kullan
 
-`docs/index.html` dosyasını aç. İnternet gerekmez.
+**<https://bugolab.github.io/altyazi-doktoru/>** adresini aç, dosyanı seç. İnternetsiz kullanmak için `docs/index.html` dosyasını indirip açman yeter.
 
 ## Komut satırında kullan
 

@@ -18,7 +18,7 @@ Reads SRT and WebVTT. No dependencies. Files never leave the device.
 
 ## Use
 
-Open `docs/index.html` in a browser, or with Node.js 20 or later:
+Open **<https://bugolab.github.io/altyazi-doktoru/>** (or `docs/index.html` offline), or use Node.js 20 or later:
 
 ```sh
 node bin/altyazi-doktoru.js --lang en film.srt   # writes film.onarildi.srt
