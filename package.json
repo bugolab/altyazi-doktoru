@@ -1,0 +1,17 @@
+{
+  "name": "altyazi-doktoru",
+  "version": "0.1.0",
+  "description": "Repair broken Turkish characters in subtitle files and check them for timing and readability problems.",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": "./src/index.js",
+  "bin": { "altyazi-doktoru": "bin/altyazi-doktoru.js" },
+  "files": ["src", "bin", "README.md", "README.en.md", "LICENSE"],
+  "scripts": {
+    "test": "node --test",
+    "build": "node scripts/build-page.js"
+  },
+  "engines": { "node": ">=20" },
+  "keywords": ["subtitle", "srt", "vtt", "turkish", "altyazi", "mojibake", "encoding", "lint"],
+  "license": "MIT"
+}
